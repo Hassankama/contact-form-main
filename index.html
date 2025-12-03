@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Contact form</title>
+
+ <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <div class="container">
+
+<form class="contact-form">
+  <div class="name">
+    <div class="Fname">
+      <label for="first-name">First name</label>
+      <input type="text" id="first-name" >
+    </div>
+    <div class="Sname">
+         <label for="second-name">Second name</label>
+      <input type="text" id="second-name" >
+    </div>
+  </div>
+  <div class="eml">
+  <label for="email">Email Address</label>
+  <input type="email" id="email" placeholder=" Please enter a valid email address" >
+  </div>
+
+
+  <div class="query">
+    <div class="has">
+  <input type="radio" id="General" name="type" >
+    <label for="General">General Enquiry</label>
+    </div>
+   
+<br>
+<div class="has">
+     <input type="radio" id="Support" name="type" >
+    <label for="Support">Support Request</label>
+</div>
+
+
+  </div>
+  <div class="msg">
+    <label for="Message">Message</label>
+    <textarea name="Message" id="Message" ></textarea>
+
+  </div>
+  <div class="check">
+<input type="checkbox" id="consentCheckbox">
+<label for="consentCheckbox">I consent to being contacted by the team</label>
+
+  </div>
+   
+
+    <input type="submit" id="sub" >
+
+</form>
+  </div>
+  
+
+  <!-- 
+
+  Email Address
+  Please enter a valid email address
+  This field is required
+
+  Query Type
+  General Enquiry
+  Support Request
+  Please select a query type
+
+  Message
+  This field is required
+
+  I consent to being contacted by the team
+  To submit this form, please consent to being contacted
+
+  Submit
+
+  Message Sent!
+  Thanks for completing the form. We'll be in touch soon!
+   -->
+<!-- <footer>
+ Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Hassan Kamal</a>.
+  
+</footer>    -->
+<script src="JS/st.js"></script>
+</body>
+</html>
